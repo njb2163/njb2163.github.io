@@ -1,23 +1,18 @@
 {
   "files": {
-    "main.css": "/static/css/main.c30a6333.css",
-    "main.js": "/static/js/main.0e95c131.js",
-    "static/js/488.ee345d77.chunk.js": "/static/js/488.ee345d77.chunk.js",
-    "static/media/fa-solid-900.ttf": "/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
-    "static/media/fa-brands-400.ttf": "/static/media/fa-brands-400.1815e00441357e01619e.ttf",
-    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
-    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.c210719e60948b211a12.woff2",
-    "static/media/fa-regular-400.ttf": "/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
-    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
-    "static/media/fa-v4compatibility.ttf": "/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
-    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
+    "main.css": "/static/css/main.dba4d02c.css",
+    "main.js": "/static/js/main.6ea55c82.js",
+    "static/media/overpass-latin-ext-wght-normal.woff2": "/static/media/overpass-latin-ext-wght-normal.a865bfe78e884f8645ac.woff2",
+    "static/media/overpass-latin-wght-normal.woff2": "/static/media/overpass-latin-wght-normal.9682e17bb7515eea6698.woff2",
+    "static/media/overpass-cyrillic-wght-normal.woff2": "/static/media/overpass-cyrillic-wght-normal.61964b423dcac9eec8a8.woff2",
+    "static/media/overpass-cyrillic-ext-wght-normal.woff2": "/static/media/overpass-cyrillic-ext-wght-normal.aaf85bb5fcf4a6734654.woff2",
+    "static/media/overpass-vietnamese-wght-normal.woff2": "/static/media/overpass-vietnamese-wght-normal.cd31a76775d2bd397988.woff2",
     "index.html": "/index.html",
-    "main.c30a6333.css.map": "/static/css/main.c30a6333.css.map",
-    "main.0e95c131.js.map": "/static/js/main.0e95c131.js.map",
-    "488.ee345d77.chunk.js.map": "/static/js/488.ee345d77.chunk.js.map"
+    "main.dba4d02c.css.map": "/static/css/main.dba4d02c.css.map",
+    "main.6ea55c82.js.map": "/static/js/main.6ea55c82.js.map"
   },
   "entrypoints": [
-    "static/css/main.c30a6333.css",
-    "static/js/main.0e95c131.js"
+    "static/css/main.dba4d02c.css",
+    "static/js/main.6ea55c82.js"
   ]
 }
