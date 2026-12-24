@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.dba4d02c.css",
-    "main.js": "/static/js/main.6ea55c82.js",
+    "main.js": "/static/js/main.d0f0a200.js",
     "static/media/overpass-latin-ext-wght-normal.woff2": "/static/media/overpass-latin-ext-wght-normal.a865bfe78e884f8645ac.woff2",
     "static/media/overpass-latin-wght-normal.woff2": "/static/media/overpass-latin-wght-normal.9682e17bb7515eea6698.woff2",
     "static/media/overpass-cyrillic-wght-normal.woff2": "/static/media/overpass-cyrillic-wght-normal.61964b423dcac9eec8a8.woff2",
@@ -9,10 +9,10 @@
     "static/media/overpass-vietnamese-wght-normal.woff2": "/static/media/overpass-vietnamese-wght-normal.cd31a76775d2bd397988.woff2",
     "index.html": "/index.html",
     "main.dba4d02c.css.map": "/static/css/main.dba4d02c.css.map",
-    "main.6ea55c82.js.map": "/static/js/main.6ea55c82.js.map"
+    "main.d0f0a200.js.map": "/static/js/main.d0f0a200.js.map"
   },
   "entrypoints": [
     "static/css/main.dba4d02c.css",
-    "static/js/main.6ea55c82.js"
+    "static/js/main.d0f0a200.js"
   ]
 }
