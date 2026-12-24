@@ -148,7 +148,7 @@ export const game = {
 
 // Career map. Times are decimal years; every stop links to an
 // experience id, through `role` when two stops share one entry.
-export const mapRange = { start: 2019, end: 2027 };
+export const mapRange = { start: 2019, end: 2027.5 };
 
 // `from` or `to` of null runs off the page. `ends` stops a branch without
 // rejoining the study line. Drawn in order, so the study line covers the
@@ -206,8 +206,7 @@ export const mapStops = [
     id: "ode",
     line: "work",
     at: 2026.5,
-    label: "Acquired, now Ode",
-    anchor: "end",
+    label: "Ode with Anthropic",
     above: true,
   },
 ];
