@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- Source for public/resume.pdf. After editing, print this page to PDF from
+     Chrome (Letter, no headers or footers) and save it over that file. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Nicholas-Bindela-Resume</title>
+    <style>
+      @page { size: 8.5in 11in; margin: 0; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { width: 8.5in; padding: 26pt 36pt 0; font: 9.5pt/10.3pt "Times New Roman", Times, serif; color: #000; }
+      h1 { font-size: 19pt; line-height: 21pt; text-align: center; }
+      .contact { text-align: center; margin-top: 2pt; }
+      .contact a { color: #00f; }
+      h2 { font-size: 11pt; line-height: 13pt; margin-top: 4pt; border-bottom: 0.75pt solid #000; margin-bottom: 1.5pt; }
+      .row { display: flex; justify-content: space-between; }
+      h3 { font-size: inherit; }
+      .entry + .entry, .role + .role { margin-top: 2pt; }
+      ul { list-style: none; }
+      li { position: relative; padding-left: 19.25pt; }
+      li::before { content: "●"; position: absolute; left: 0; font-size: 7pt; }
+    </style>
+  </head>
+  <body>
+    <h1>Nicholas Bindela</h1>
+    <p class="contact">New York, New York | (914) 539-1544 | njb2163@columbia.edu | <a href="https://njb2163.github.io/">https://njb2163.github.io/</a></p>
+
+    <h2>EDUCATION</h2>
+    <div class="entry">
+      <div class="row"><h3>Columbia University</h3><span>New York, NY</span></div>
+      <div class="row"><p><i>M.S. in Computer Science, Concentration in Machine Learning</i> <b>GPA: 4.1/4.0</b></p><span>Dec 2025</span></div>
+      <ul><li>Relevant coursework: Databases, Algorithms, AI, Applied ML, Computer Vision, Generative LLMs</li></ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Bucknell University</h3><span>Lewisburg, PA</span></div>
+      <div class="row"><p><i>B.S. in Computer Science and Engineering, Minor in Economics</i> <b>GPA: 3.7/4.0</b></p><span>May 2021</span></div>
+      <ul><li>Relevant coursework: Linear Algebra, Discrete Structures, Probability &amp; Statistics</li></ul>
+    </div>
+
+    <h2>LANGUAGE AND IT SKILLS</h2>
+    <p><b>Languages &amp; Frameworks:</b> Python, SQL, Next.js, Node.js, React.js, JavaScript, TailwindCSS, HTML5, CSS3</p>
+    <p><b>Python Libraries:</b> Flask, FastAPI, NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, PyTorch</p>
+    <p><b>Databases:</b> PostgreSQL, MySQL, MongoDB</p>
+    <p><b>Tools &amp; Platforms:</b> AWS, Terraform, Jenkins, Git, Docker</p>
+    <p><b>AWS Services:</b> EMR, EC2, S3, Route 53, DynamoDB, Lambda, ECS, SQS, SNS, Kinesis, CloudWatch, EventBridge, AuroraDB</p>
+
+    <h2>WORK EXPERIENCE</h2>
+    <div class="entry">
+      <div class="row"><h3>Ode with Anthropic (formerly Fractional AI, acquired May 2026)</h3><span>New York, NY</span></div>
+      <div class="row"><i>Member of Technical Staff</i><span>Jul 2026 - Present</span></div>
+      <div class="row"><i>Engineer, promoted to Senior Engineer</i><span>Jan 2026 - Jul 2026</span></div>
+      <ul>
+        <li>Engineer at an AI services firm that helps companies put frontier models into production, continuing through its acquisition</li>
+        <li>Presented on eval-driven development and published an engineering blog post on automated prompt optimization with GEPA</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Silhouet</h3><span>New York, NY</span></div>
+      <div class="row"><i>Co-founder and CTO</i><span>Dec 2024 - Feb 2026</span></div>
+      <ul>
+        <li>Partnered with the CEO to translate the business vision for a B2B SaaS fashion platform into a functional MVP, defining scope, technical requirements, and product roadmap. Managed a 3-engineer team by creating Epics/User Stories, distributing tasks, and providing technical guidance</li>
+        <li>Architected and built the full-stack application: a Next.js frontend with Tailwind CSS, a Python backend, and Firebase resources. Set up GitHub version control, CI/CD pipeline with Google Cloud Deploy + Firebase Hosting, local integration testing, and REST APIs for frontend integration</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Chewy</h3><span>Boston, MA</span></div>
+      <div class="role">
+        <div class="row"><i>Software Engineer II</i><span>Oct 2024 - Sep 2025</span></div>
+        <ul>
+          <li>Spearheaded the design and implementation of new services on the supply chain platform, leading architecture, development, testing, and adoption of client-facing features while ensuring smooth integration with existing systems</li>
+          <li>Built a multi-service architecture on AWS ECS, connecting a frontend to a backend with Aurora Postgres, orchestrating ML workloads on EMR, and enabling event-driven processing with DynamoDB and Kinesis for real-time status updates and communication</li>
+        </ul>
+      </div>
+      <div class="role">
+        <div class="row"><i>Software Engineer I</i><span>Sep 2022 - Oct 2024</span></div>
+        <ul>
+          <li>Built a service to load input data to S3, utilized Crawlers to make data available to query in Athena, created EventBridge schedules to trigger 8+ ML models to run on EMR</li>
+          <li>Implemented Lambdas to process output data from ML models and then send to external systems. Data is used to send Purchase Orders to over 100 vendors each day</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Columbia University and Ask2AI</h3><span>New York, NY</span></div>
+      <div class="row"><i>AI in Finance Course, Machine Learning Research Assistant</i><span>Jun 2024 - Aug 2024</span></div>
+      <ul>
+        <li>Led development and evaluation of predictive models for commercial loan defaults, training and testing over 10 linear and tree-based models to improve prediction accuracy</li>
+        <li>Improved previous best AUC by 11%, achieving a new high of 0.96—surpassing prior benchmarks through advanced feature engineering, data preprocessing, and hyperparameter tuning</li>
+        <li>Utilized Shapley Adaptive Reasoning to enhance model interpretability, revealing a commercial loanee’s industry—particularly in Technology—significantly impacts default probability</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>FAST Enterprises</h3><span>Hartford, CT</span></div>
+      <div class="row"><i>Implementation Consultant</i><span>Sep 2021 - Sep 2022</span></div>
+      <ul><li>Implemented a tax refund subsystem using C# and MySQL, resolved refund-related issues during two major software rollouts, and ran weekly client meetings to refine software functionality based on feedback</li></ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Bucknell University</h3><span>Lewisburg, PA</span></div>
+      <div class="row"><i>AI and Cognitive Science Research Assistant</i><span>Jun 2019 - May 2020</span></div>
+      <ul><li>Conducted NSF-funded research over 12 months to develop a cognitive agent API using Python and Common-LISP, enabling human-like agents to learn from simulated environments and perform simple tasks</li></ul>
+    </div>
+
+    <h2>TECHNICAL PROJECTS</h2>
+    <div class="entry">
+      <div class="row"><h3>End-to-End Social Media App: UI/UX &amp; Fullstack Development</h3><span>Sep 2024 - Dec 2024</span></div>
+      <ul><li>Designed and developed a social media application by consulting stakeholders, prototyping 30 potential solutions, creating low and high-fidelity screens, and implementing a React front end with a Flask back end</li></ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Predicting Spotify Track Popularity Using Regression Models</h3><span>Sep 2024 - Dec 2024</span></div>
+      <ul><li>Built and optimized regression models to analyze a dataset of 30,000 Spotify tracks, achieving a 9% improvement in MAE compared to baseline models and identified key predictors danceability, energy, and valence, with tree based models having best performance</li></ul>
+    </div>
+  </body>
+</html>

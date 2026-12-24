@@ -1,629 +1,470 @@
-@import "tailwindcss";
+/* Colours sampled from the headshot: dusk sky, signal yellow, awning red,
+   street-sign green. */
+:root {
+  --sky: #a9d3e6;
+  --sky-light: #e3f1f7;
+  --signal: #ffc425;
+  --awning: #b8232f;
+  --sign: #006747;
+  --ink: #12284c;
+  --ink-soft: #47587a;
+}
 
-html, body, #root {
-    height: 100%;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    background-color: var(--color-alice-blue-500); 
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    400 1.125rem/1.55 "Overpass Variable",
+    "Highway Gothic",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
-main {
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
+h1,
+h2,
+h3,
+p,
+ol,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
 }
 
-@media (min-width: 768px) {
-    main {
-        flex-direction: row;
-    }
+ol,
+ul {
+  list-style: none;
 }
 
-@layer base {
-    :root {
-        --color-indigo-dye-100: #020f1a;
-        --color-indigo-dye-200: #031e34;
-        --color-indigo-dye-300: #052d4e;
-        --color-indigo-dye-400: #073c68;
-        --color-indigo-dye-500: #084b83;
-        --color-indigo-dye-600: #0d73c7;
-        --color-indigo-dye-700: #2d99f2;
-        --color-indigo-dye-800: #73bbf6;
-        --color-indigo-dye-900: #b9ddfb;
-
-        --color-alice-blue-100: #003163;
-        --color-alice-blue-200: #0063c6;
-        --color-alice-blue-300: #2a94ff;
-        --color-alice-blue-400: #8dc6ff;
-        --color-alice-blue-500: #eff7ff;
-        --color-alice-blue-600: #f3f9ff;
-        --color-alice-blue-700: #f6faff;
-        --color-alice-blue-800: #f9fcff;
-        --color-alice-blue-900: #fcfdff;
-
-        --color-drab-dark-brown-100: #0c0b06;
-        --color-drab-dark-brown-200: #18150d;
-        --color-drab-dark-brown-300: #242013;
-        --color-drab-dark-brown-400: #302a19;
-        --color-drab-dark-brown-500: #3b341f;
-        --color-drab-dark-brown-600: #73653d;
-        --color-drab-dark-brown-700: #a8955b;
-        --color-drab-dark-brown-800: #c5b891;
-        --color-drab-dark-brown-900: #e2dcc8;
-
-        --color-viridian-100: #0e1a15;
-        --color-viridian-200: #1d3529;
-        --color-viridian-300: #2b4f3e;
-        --color-viridian-400: #3a6952;
-        --color-viridian-500: #498467;
-        --color-viridian-600: #61a886;
-        --color-viridian-700: #89bea4;
-        --color-viridian-800: #b0d4c2;
-        --color-viridian-900: #d8e9e1;
-
-        --color-russian-violet-100: #08040e;
-        --color-russian-violet-200: #0f081d;
-        --color-russian-violet-300: #170c2b;
-        --color-russian-violet-400: #1f1039;
-        --color--500: #261447;
-        --color-russian-violet-600: #492789;
-        --color-russian-violet-700: #6c3bc8;
-        --color-russian-violet-800: #9d7dda;
-        --color-russian-violet-900: #cebeed;
-    }
+a {
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
 }
 
-@layer utilities {
-    /* Utilities for color combinations */
-
-    /* Indigo Dye */
-    .bg-indigo-dye-100 {
-        background-color: var(--color-indigo-dye-100);
-    }
-
-    .bg-indigo-dye-200 {
-        background-color: var(--color-indigo-dye-200);
-    }
-
-    .bg-indigo-dye-300 {
-        background-color: var(--color-indigo-dye-300);
-    }
-
-    .bg-indigo-dye-400 {
-        background-color: var(--color-indigo-dye-400);
-    }
-
-    .bg-indigo-dye-500 {
-        background-color: var(--color-indigo-dye-500);
-    }
-
-    .bg-indigo-dye-600 {
-        background-color: var(--color-indigo-dye-600);
-    }
-
-    .bg-indigo-dye-700 {
-        background-color: var(--color-indigo-dye-700);
-    }
-
-    .bg-indigo-dye-800 {
-        background-color: var(--color-indigo-dye-800);
-    }
-
-    .bg-indigo-dye-900 {
-        background-color: var(--color-indigo-dye-900);
-    }
-
-    .text-indigo-dye-100 {
-        color: var(--color-indigo-dye-100);
-    }
-
-    .text-indigo-dye-200 {
-        color: var(--color-indigo-dye-200);
-    }
-
-    .text-indigo-dye-300 {
-        color: var(--color-indigo-dye-300);
-    }
-
-    .text-indigo-dye-400 {
-        color: var(--color-indigo-dye-400);
-    }
-
-    .text-indigo-dye-500 {
-        color: var(--color-indigo-dye-500);
-    }
-
-    .text-indigo-dye-600 {
-        color: var(--color-indigo-dye-600);
-    }
-
-    .text-indigo-dye-700 {
-        color: var(--color-indigo-dye-700);
-    }
-
-    .text-indigo-dye-800 {
-        color: var(--color-indigo-dye-800);
-    }
-
-    .text-indigo-dye-900 {
-        color: var(--color-indigo-dye-900);
-    }
-
-    .border-indigo-dye-100 {
-        border-color: var(--color-indigo-dye-100);
-    }
-
-    .border-indigo-dye-200 {
-        border-color: var(--color-indigo-dye-200);
-    }
-
-    .border-indigo-dye-300 {
-        border-color: var(--color-indigo-dye-300);
-    }
-
-    .border-indigo-dye-400 {
-        border-color: var(--color-indigo-dye-400);
-    }
-
-    .border-indigo-dye-500 {
-        border-color: var(--color-indigo-dye-500);
-    }
-
-    .border-indigo-dye-600 {
-        border-color: var(--color-indigo-dye-600);
-    }
-
-    .border-indigo-dye-700 {
-        border-color: var(--color-indigo-dye-700);
-    }
-
-    .border-indigo-dye-800 {
-        border-color: var(--color-indigo-dye-800);
-    }
-
-    .border-indigo-dye-900 {
-        border-color: var(--color-indigo-dye-900);
-    }
-
-    /* Alice Blue */
-    .bg-alice-blue-100 {
-        background-color: var(--color-alice-blue-100);
-    }
-
-    .bg-alice-blue-200 {
-        background-color: var(--color-alice-blue-200);
-    }
-
-    .bg-alice-blue-300 {
-        background-color: var(--color-alice-blue-300);
-    }
-
-    .bg-alice-blue-400 {
-        background-color: var(--color-alice-blue-400);
-    }
-
-    .bg-alice-blue-500 {
-        background-color: var(--color-alice-blue-500);
-    }
-
-    .bg-alice-blue-600 {
-        background-color: var(--color-alice-blue-600);
-    }
-
-    .bg-alice-blue-700 {
-        background-color: var(--color-alice-blue-700);
-    }
-
-    .bg-alice-blue-800 {
-        background-color: var(--color-alice-blue-800);
-    }
-
-    .bg-alice-blue-900 {
-        background-color: var(--color-alice-blue-900);
-    }
-
-    .text-alice-blue-100 {
-        color: var(--color-alice-blue-100);
-    }
-
-    .text-alice-blue-200 {
-        color: var(--color-alice-blue-200);
-    }
-
-    .text-alice-blue-300 {
-        color: var(--color-alice-blue-300);
-    }
-
-    .text-alice-blue-400 {
-        color: var(--color-alice-blue-400);
-    }
-
-    .text-alice-blue-500 {
-        color: var(--color-alice-blue-500);
-    }
-
-    .text-alice-blue-600 {
-        color: var(--color-alice-blue-600);
-    }
-
-    .text-alice-blue-700 {
-        color: var(--color-alice-blue-700);
-    }
-
-    .text-alice-blue-800 {
-        color: var(--color-alice-blue-800);
-    }
-
-    .text-alice-blue-900 {
-        color: var(--color-alice-blue-900);
-    }
-
-    .border-alice-blue-100 {
-        border-color: var(--color-alice-blue-100);
-    }
-
-    .border-alice-blue-200 {
-        border-color: var(--color-alice-blue-200);
-    }
-
-    .border-alice-blue-300 {
-        border-color: var(--color-alice-blue-300);
-    }
-
-    .border-alice-blue-400 {
-        border-color: var(--color-alice-blue-400);
-    }
-
-    .border-alice-blue-500 {
-        border-color: var(--color-alice-blue-500);
-    }
-
-    .border-alice-blue-600 {
-        border-color: var(--color-alice-blue-600);
-    }
-
-    .border-alice-blue-700 {
-        border-color: var(--color-alice-blue-700);
-    }
-
-    .border-alice-blue-800 {
-        border-color: var(--color-alice-blue-800);
-    }
-
-    .border-alice-blue-900 {
-        border-color: var(--color-alice-blue-900);
-    }
-
-    /* Drab Dark Brown */
-    .bg-drab-dark-brown-100 {
-        background-color: var(--color-drab-dark-brown-100);
-    }
-
-    .bg-drab-dark-brown-200 {
-        background-color: var(--color-drab-dark-brown-200);
-    }
-
-    .bg-drab-dark-brown-300 {
-        background-color: var(--color-drab-dark-brown-300);
-    }
-
-    .bg-drab-dark-brown-400 {
-        background-color: var(--color-drab-dark-brown-400);
-    }
-
-    .bg-drab-dark-brown-500 {
-        background-color: var(--color-drab-dark-brown-500);
-    }
-
-    .bg-drab-dark-brown-600 {
-        background-color: var(--color-drab-dark-brown-600);
-    }
-
-    .bg-drab-dark-brown-700 {
-        background-color: var(--color-drab-dark-brown-700);
-    }
-
-    .bg-drab-dark-brown-800 {
-        background-color: var(--color-drab-dark-brown-800);
-    }
-
-    .bg-drab-dark-brown-900 {
-        background-color: var(--color-drab-dark-brown-900);
-    }
-
-    .text-drab-dark-brown-100 {
-        color: var(--color-drab-dark-brown-100);
-    }
-
-    .text-drab-dark-brown-200 {
-        color: var(--color-drab-dark-brown-200);
-    }
-
-    .text-drab-dark-brown-300 {
-        color: var(--color-drab-dark-brown-300);
-    }
-
-    .text-drab-dark-brown-400 {
-        color: var(--color-drab-dark-brown-400);
-    }
-
-    .text-drab-dark-brown-500 {
-        color: var(--color-drab-dark-brown-500);
-    }
-
-    .text-drab-dark-brown-600 {
-        color: var(--color-drab-dark-brown-600);
-    }
-
-    .text-drab-dark-brown-700 {
-        color: var(--color-drab-dark-brown-700);
-    }
-
-    .text-drab-dark-brown-800 {
-        color: var(--color-drab-dark-brown-800);
-    }
-
-    .text-drab-dark-brown-900 {
-        color: var(--color-drab-dark-brown-900);
-    }
-
-    .border-drab-dark-brown-100 {
-        border-color: var(--color-drab-dark-brown-100);
-    }
-
-    .border-drab-dark-brown-200 {
-        border-color: var(--color-drab-dark-brown-200);
-    }
-
-    .border-drab-dark-brown-300 {
-        border-color: var(--color-drab-dark-brown-300);
-    }
-
-    .border-drab-dark-brown-400 {
-        border-color: var(--color-drab-dark-brown-400);
-    }
-
-    .border-drab-dark-brown-500 {
-        border-color: var(--color-drab-dark-brown-500);
-    }
-
-    .border-drab-dark-brown-600 {
-        border-color: var(--color-drab-dark-brown-600);
-    }
-
-    .border-drab-dark-brown-700 {
-        border-color: var(--color-drab-dark-brown-700);
-    }
-
-    .border-drab-dark-brown-800 {
-        border-color: var(--color-drab-dark-brown-800);
-    }
-
-    .border-drab-dark-brown-900 {
-        border-color: var(--color-drab-dark-brown-900);
-    }
-
-    /* Viridian */
-    .bg-viridian-100 {
-        background-color: var(--color-viridian-100);
-    }
-
-    .bg-viridian-200 {
-        background-color: var(--color-viridian-200);
-    }
-
-    .bg-viridian-300 {
-        background-color: var(--color-viridian-300);
-    }
-
-    .bg-viridian-400 {
-        background-color: var(--color-viridian-400);
-    }
-
-    .bg-viridian-500 {
-        background-color: var(--color-viridian-500);
-    }
-
-    .bg-viridian-600 {
-        background-color: var(--color-viridian-600);
-    }
-
-    .bg-viridian-700 {
-        background-color: var(--color-viridian-700);
-    }
-
-    .bg-viridian-800 {
-        background-color: var(--color-viridian-800);
-    }
-
-    .bg-viridian-900 {
-        background-color: var(--color-viridian-900);
-    }
-
-    .text-viridian-100 {
-        color: var(--color-viridian-100);
-    }
-
-    .text-viridian-200 {
-        color: var(--color-viridian-200);
-    }
-
-    .text-viridian-300 {
-        color: var(--color-viridian-300);
-    }
-
-    .text-viridian-400 {
-        color: var(--color-viridian-400);
-    }
-
-    .text-viridian-500 {
-        color: var(--color-viridian-500);
-    }
-
-    .text-viridian-600 {
-        color: var(--color-viridian-600);
-    }
-
-    .text-viridian-700 {
-        color: var(--color-viridian-700);
-    }
-
-    .text-viridian-800 {
-        color: var(--color-viridian-800);
-    }
-
-    .text-viridian-900 {
-        color: var(--color-viridian-900);
-    }
-
-    .border-viridian-100 {
-        border-color: var(--color-viridian-100);
-    }
-
-    .border-viridian-200 {
-        border-color: var(--color-viridian-200);
-    }
-
-    .border-viridian-300 {
-        border-color: var(--color-viridian-300);
-    }
-
-    .border-viridian-400 {
-        border-color: var(--color-viridian-400);
-    }
-
-    .border-viridian-500 {
-        border-color: var(--color-viridian-500);
-    }
-
-    .border-viridian-600 {
-        border-color: var(--color-viridian-600);
-    }
-
-    .border-viridian-700 {
-        border-color: var(--color-viridian-700);
-    }
-
-    .border-viridian-800 {
-        border-color: var(--color-viridian-800);
-    }
-
-    .border-viridian-900 {
-        border-color: var(--color-viridian-900);
-    }
-
-    /* Russian Violet */
-    .bg-russian-violet-100 {
-        background-color: var(--color-russian-violet-100);
-    }
-
-    .bg-russian-violet-200 {
-        background-color: var(--color-russian-violet-200);
-    }
-
-    .bg-russian-violet-300 {
-        background-color: var(--color-russian-violet-300);
-    }
-
-    .bg-russian-violet-400 {
-        background-color: var(--color-russian-violet-400);
-    }
-
-    .bg-russian-violet-500 {
-        background-color: var(--color-russian-violet-500);
-    }
-
-    .bg-russian-violet-600 {
-        background-color: var(--color-russian-violet-600);
-    }
-
-    .bg-russian-violet-700 {
-        background-color: var(--color-russian-violet-700);
-    }
-
-    .bg-russian-violet-800 {
-        background-color: var(--color-russian-violet-800);
-    }
-
-    .bg-russian-violet-900 {
-        background-color: var(--color-russian-violet-900);
-    }
-
-    .text-russian-violet-100 {
-        color: var(--color-russian-violet-100);
-    }
-
-    .text-russian-violet-200 {
-        color: var(--color-russian-violet-200);
-    }
-
-    .text-russian-violet-300 {
-        color: var(--color-russian-violet-300);
-    }
-
-    .text-russian-violet-400 {
-        color: var(--color-russian-violet-400);
-    }
-
-    .text-russian-violet-500 {
-        color: var(--color-russian-violet-500);
-    }
-
-    .text-russian-violet-600 {
-        color: var(--color-russian-violet-600);
-    }
-
-    .text-russian-violet-700 {
-        color: var(--color-russian-violet-700);
-    }
-
-    .text-russian-violet-800 {
-        color: var(--color-russian-violet-800);
-    }
-
-    .text-russian-violet-900 {
-        color: var(--color-russian-violet-900);
-    }
-
-    .border-russian-violet-100 {
-        border-color: var(--color-russian-violet-100);
-    }
-
-    .border-russian-violet-200 {
-        border-color: var(--color-russian-violet-200);
-    }
-
-    .border-russian-violet-300 {
-        border-color: var(--color-russian-violet-300);
-    }
-
-    .border-russian-violet-400 {
-        border-color: var(--color-russian-violet-400);
-    }
-
-    .border-russian-violet-500 {
-        border-color: var(--color-russian-violet-500);
-    }
-
-    .border-russian-violet-600 {
-        border-color: var(--color-russian-violet-600);
-    }
-
-    .border-russian-violet-700 {
-        border-color: var(--color-russian-violet-700);
-    }
-
-    .border-russian-violet-800 {
-        border-color: var(--color-russian-violet-800);
-    }
-
-    .border-russian-violet-900 {
-        border-color: var(--color-russian-violet-900);
-    }
-
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.wrap {
+  width: min(1200px, 100% - clamp(2.5rem, 8vw, 7rem));
+  margin-inline: auto;
+}
+
+.study {
+  --line: var(--ink);
+}
+.work {
+  --line: var(--awning);
+}
+.branch {
+  --line: var(--sign);
+}
+
+/* Hero */
+.hero {
+  background: var(--sky);
+  overflow: hidden;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 23rem);
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.intro-text {
+  padding-top: clamp(3rem, 7vw, 6rem);
+}
+
+.intro img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 0 0 1.5rem 1.5rem;
+}
+
+h1 {
+  font-size: clamp(3.25rem, 9.2vw, 8rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+}
+
+.lede {
+  max-width: 33em;
+  margin-top: 1.75rem;
+  font-size: clamp(1.2rem, 1.7vw, 1.45rem);
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 2rem;
+  font-weight: 700;
+}
+
+.button {
+  padding: 0.8rem 1.35rem 0.65rem;
+  border-radius: 0.4rem;
+  background: var(--signal);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #ffd662;
+}
+
+/* Career map */
+.career-map {
+  padding: 2.5rem 0 2.25rem;
+}
+
+.map {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.map-tall {
+  display: none;
+}
+
+.map-years line {
+  stroke: #fff;
+  stroke-opacity: 0.55;
+}
+
+.map-years text {
+  fill: var(--ink);
+  font-size: 15px;
+}
+
+.map-line {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 11;
+  stroke-dasharray: 1;
+  animation: draw 1.6s cubic-bezier(0.6, 0, 0.2, 1) backwards;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.map-stop circle {
+  fill: #fff;
+  stroke: var(--line);
+  stroke-width: 5;
+}
+
+.map-stop text {
+  fill: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  /* Keeps year rules from cutting through the labels. */
+  paint-order: stroke;
+  stroke: var(--sky);
+  stroke-width: 5;
+}
+
+.map-stop:hover circle,
+.map-stop:focus-visible circle {
+  fill: var(--signal);
+}
+
+.map-stop:hover text,
+.map-stop:focus-visible text {
+  text-decoration: underline;
+}
+
+.map-leader {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.map-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin-top: 1.25rem;
+  font-size: 1rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 1.75rem;
+  height: 0.5rem;
+  margin-right: 0.6rem;
+  background: var(--line);
+  vertical-align: 0.1em;
+}
+
+/* Sections */
+section {
+  padding-top: clamp(4rem, 8vw, 7rem);
+}
+
+h2 {
+  margin-bottom: 2rem;
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+h3 a {
+  text-decoration-color: transparent;
+}
+
+h3 a:hover {
+  text-decoration-color: currentColor;
+}
+
+.role {
+  position: relative;
+  display: grid;
+  grid-template-columns: 20rem minmax(0, 40rem);
+  gap: 0.5rem 3rem;
+  padding: 1.5rem 1.5rem 1.5rem 2.75rem;
+  scroll-margin: 25vh;
+}
+
+/* The map's line carries on down the list, one coloured segment per role. */
+.role::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0.35rem;
+  width: 0.6rem;
+  background: var(--line);
+}
+
+.role::after {
+  content: "";
+  position: absolute;
+  top: 1.65rem;
+  left: 0;
+  width: 1.3rem;
+  height: 1.3rem;
+  border: 4px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+}
+
+.role:target {
+  background: var(--sky-light);
+}
+
+.role:target::after {
+  background: var(--signal);
+}
+
+.dates,
+.tools {
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+
+.title,
+.formerly {
+  font-weight: 700;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.75rem clamp(2rem, 6vw, 6rem);
+}
+
+.projects p {
+  max-width: 32em;
+  margin-top: 0.35rem;
+}
+
+/* Game: uses the game's own green and gold. */
+.game {
+  margin-top: clamp(4rem, 8vw, 7rem);
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+  background: #1d3a2f;
+  color: #f3ead0;
+}
+
+.game h2 {
+  margin-bottom: 1.25rem;
+  color: #e0b354;
+}
+
+.game p {
+  max-width: 34em;
+}
+
+.game :focus-visible {
+  outline-color: #e0b354;
+}
+
+.game-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.game img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.game iframe {
+  display: block;
+  width: 100%;
+  height: min(52rem, 88vh);
+  margin-top: 2rem;
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+button.button {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: clamp(4rem, 9vw, 8rem);
+  padding: clamp(3rem, 6vw, 5rem) 0;
+  background: var(--sign);
+  color: #fff;
+}
+
+footer p {
+  max-width: 18em;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+footer :focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 767px) {
+  .actions {
+    column-gap: 1.25rem;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .intro img {
+    width: min(17rem, 80%);
+    height: auto;
+    border-radius: 1.25rem;
+  }
+
+  .game-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* The game needs the whole phone screen. */
+  .play-here {
+    display: none;
+  }
+
+  .play-full {
+    padding: 0.8rem 1.35rem 0.65rem;
+    border-radius: 0.4rem;
+    background: var(--signal);
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .map-wide {
+    display: none;
+  }
+
+  .map-tall {
+    display: block;
+    max-width: 26rem;
+  }
+
+  .map-tall .map-line {
+    stroke-width: 9;
+  }
+
+  .map-tall .map-stop text {
+    font-size: 16px;
+  }
+
+  .role,
+  .projects {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .role {
+    padding-right: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .intro {
+    grid-template-columns: 1fr 17rem;
+    gap: 2rem;
+  }
+
+  .map-wide .map-stop text,
+  .map-wide .map-years text {
+    font-size: 20px;
+  }
+
+  .role {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    column-gap: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .map-line {
+    animation: none;
+  }
 }
